@@ -1,6 +1,6 @@
 # Backlog
 
-The weird thing about the Backlog is it will not be done.
+The weird thing about a Backlog is it will not be done.
 
 Well, some issues in the Backlog will be done, actually, but we need to focus on what is more valuable, choose the issues, create the Sprint and define the Epics, do it first in the timebox, normally 2 weeks, and forget the rest for now.
 
