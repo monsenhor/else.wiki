@@ -1,0 +1,108 @@
+= What is Agille Programming?
+Ricardo Filipo
+
+It is an agile approach to project management, often used in software development. It helps teams react to development instability incrementally, in iterative work cycles called sprints. Project management paradigm that preceded it: waterfall, or traditional sequential development.
+
+== What are the origins of agile programming?
+
+The roots of agile programming can be traced back to 1970, when Dr. Winston Royce gave a presentation called "Managing the Development of Large Software Systems." This work presents his thinking about waterfalls. Basically, Royce claims that building software was similar to assembling an automobile. In other words, each piece can be added separately in sequential steps. This process requires that each phase of the project be completed before the next phase begins. So developers collect requirements first, work on architecture and design comes second, and so on. Very little communication takes place during the ?hand-offs? between the groups of experts responsible for each phase of development.
+
+You will likely start thinking about the ways in which this approach to software development is flawed. For example, it assumes that the customer can identify all of the individual project needs before any coding has taken place. In other words, _waterfall_ imagines that a client knows exactly what he or she wants at the outset and that he or she can deliver an airtight and inclusive plan for realizing that vision. If you're a developer then you know it's infinitely easier for a customer to describe their vision when there's working software to iterate and react. It's a lesson that many software developers have discovered through trial and error. Also, often when a waterfall project develops, the team that developed it based on the customer's specifications finds that it's not really what the customer wanted but another project and all the programming and thinking work shows up irrelevant. In this scenario, the organization spent a lot of time and money to create a product that nobody wants.
+
+== Why agile programming?
+
+The Agile programming paradigm gives you several opportunities to assess the direction of a project during its development cycle. These evaluation possibilities are incorporated into the natural flow of agile programming in its regular work cadence, sprints or iterations. At the end of each sprint, the team presents a working piece of software to the product owner for review. This emphasis on a deliverable product ensures that the team will not get lost in requirements gathering.
+Through repeated iterations the product is continually incremented in functionality, the agile programming process is described as "repeatable" and "incremental".
+In Waterfall, development teams have only one chance to get each part of a project right. This doesn't happen in Agile, where every aspect of development is revisited throughout the lifecycle. There is virtually no chance that a project will go down the wrong path for long. Because the team regularly reassesses the direction of the project, there is always time to change course.
+
+Perhaps the effects of the "inspect and adapt" strategy are obvious: they significantly reduce development costs and marketing time. As teams can gather coding time requirements, exhaustive requirements elicitation cannot prevent a team from progressing. And because agile teams develop in short, repetitive work cycles, stakeholders have ongoing opportunity to ensure that the product being created matches the customers' vision. In short, it can be said that agile programming helps companies to manufacture products that their customers want. Rather than committing to the market an unwritten, under-optimized piece of software, agile programming empowers teams to build the best software possible. In the end, agile programming protects a product's relevancy to market and prevents a team's work from dissolving on an unpublished shelf, which is an option that makes both parties and developers happy.
+
+== Manifesto for Agile Software Development
+
+We are finding better ways to develop
+software, doing it ourselves and helping others to
+do the same. Through this work, we started to value:
+
+Individuals and interactions     more than processes and tools
+Software at work   more than comprehensive documentation
+Collaborate with the customer    more than negotiating contracts
+Responding to changes    more than following a plan
+
+That is, even if there is value in the items on the right, we value the items on the left more.
+
+
+Kent Beck
+Mike Beedle
+Arie van Bennekum
+Alistair Cockburn
+Ward Cunningham
+Martin Fowler
+James Grenning
+Jim Highsmith
+Andrew Hunt
+Ron Jeffries
+Jon Kern
+Brian marick
+Robert C. Martin
+Steve Mellor
+Ken Schwaber
+Jeff Sutherland
+Dave Thomas
+
+== Agile development principles
+
+. Customer satisfaction for fast and continuous delivery of useful software
+. Functional software is delivered frequently (in days or weeks, not months)
+. Functional software is the measure of progress
+. Even late changes to requirements are welcome
+. Daily cooperation and closeness between those responsible for the business and developers
+. Personal conversations are the best form of communication (co-location)
+. Projects are built around motivated people, who must be believed
+. Continuous attention to technical excellence and good design
+. Simplicity
+. Self-organized teams
+. Continuous adaptation to new situations and circumstances
+
+== Pair Programming
+
+An XP practice in which two engineers participate in an effort to develop the same functionality.
+Each one performs the activity the other is not doing: while one writes the __Unit Tests__ the other thinks about the class that will satisfy the test, for example.
+A simple experiment will show that two programmers working together will be more than twice as productive as a lone programmer on the same task.
+
+== Extreme Programming
+Mistakes are more easily corrected while the work is fresh and malleable, as in the work of the potter who makes and breaks the piece in wet clay until reaching the ideal shape that will dry ceramic art and only change shape by breaking.
+
+== Communication
+
+- The customer communicates its requirements to the programmers.
+- Programmers communicate their interpretation of requirements to the computer.
+- The computer communicates with users.
+- Users communicate their satisfaction with the software to the customer.
+  
+"A little Consideration, a little Thought for Others, makes all the difference."
+ Eeyore (A. to Milne)
+
+== Simplicity
+
+. The simplest solution that works (SSW or KISS),
+. Represent concepts only once (RCOO),
+. You don't need this (DNT),
+. Remove functions that are not being used.
+
+Start with the first and simplest idea that comes to mind, anything. This can be scary. Anchor yourself in your courage to try this. Remember that error is a very important step in creation. Don't expect the final solution to be that simple, but you won't know what's wrong with your simple idea unless you try it out. Use the feedback system as a guide in your creation.
+
+"Pooh hasn?t much Brain, but he never comes to any harm. He does silly things and they turn out right."
+ Piglet (A.A. Milne)
+
+== Feedback
+
+The longer the response, the worse the development process. The customer must get what he asked for implemented as soon as possible in order to be able to efficiently and securely control the measures he wants.
+XP reduces project risk by iterative development to the extreme. Customer engagement doesn't end at the planning stage, requirements errors are reconciled almost immediately. The internal quality system is maintained by programmers working in pairs, striving for simplicity. Automated tests provide feedback on how well the system meets expectations.
+XP uses feedback when integrating focusing on a solution, rather than allowing discontinuities.
+
+"Well, either a tail is or isn't there. You can?t make a mistake about it. And yours isn't there!"
+  Pooh (A.A. Milne)
+
+== Courage
+"It is hard to be brave, when you're only a Very Small Animal."
+ Piglet (A.A. Milne)
