@@ -17,51 +17,22 @@ In Waterfall, development teams have only one chance to get each part of a proje
 
 Perhaps the effects of the "inspect and adapt" strategy are obvious: they significantly reduce development costs and marketing time. As teams can gather coding time requirements, exhaustive requirements elicitation cannot prevent a team from progressing. And because agile teams develop in short, repetitive work cycles, stakeholders have ongoing opportunity to ensure that the product being created matches the customers' vision. In short, it can be said that agile programming helps companies to manufacture products that their customers want. Rather than committing to the market an unwritten, under-optimized piece of software, agile programming empowers teams to build the best software possible. In the end, agile programming protects a product's relevancy to market and prevents a team's work from dissolving on an unpublished shelf, which is an option that makes both parties and developers happy.
 
-== Manifesto for Agile Software Development
-
-We are finding better ways to develop
-software, doing it ourselves and helping others to
-do the same. Through this work, we started to value:
-
-Individuals and interactions     more than processes and tools
-Software at work   more than comprehensive documentation
-Collaborate with the customer    more than negotiating contracts
-Responding to changes    more than following a plan
-
-That is, even if there is value in the items on the right, we value the items on the left more.
-
-
-Kent Beck
-Mike Beedle
-Arie van Bennekum
-Alistair Cockburn
-Ward Cunningham
-Martin Fowler
-James Grenning
-Jim Highsmith
-Andrew Hunt
-Ron Jeffries
-Jon Kern
-Brian marick
-Robert C. Martin
-Steve Mellor
-Ken Schwaber
-Jeff Sutherland
-Dave Thomas
-
 == Agile development principles
 
 . Customer satisfaction for fast and continuous delivery of useful software
-. Functional software is delivered frequently (in days or weeks, not months)
-. Functional software is the measure of progress
 . Even late changes to requirements are welcome
+. Functional software is delivered frequently (in days or weeks, not months)
 . Daily cooperation and closeness between those responsible for the business and developers
-. Personal conversations are the best form of communication (co-location)
 . Projects are built around motivated people, who must be believed
+. Personal conversations are the best form of communication (co-location)
+. Functional software is the measure of progress
+. Sponsors, developers, and users should be able to maintain development at sustainable constant pace
 . Continuous attention to technical excellence and good design
 . Simplicity
 . Self-organized teams
 . Continuous adaptation to new situations and circumstances
+
+image::https://www.agilealliance.org/wp-content/uploads/2019/09/download-agile-manifesto-12-principles.png[Agile Manifesto]
 
 == Pair Programming
 
@@ -84,10 +55,10 @@ Mistakes are more easily corrected while the work is fresh and malleable, as in 
 
 == Simplicity
 
-. The simplest solution that works (SSW or KISS),
-. Represent concepts only once (RCOO),
-. You don't need this (DNT),
-. Remove functions that are not being used.
+- The simplest solution that works (SSW or KISS),
+- Represent concepts only once (RCOO),
+- You don't need this (DNT),
+- Remove functions that are not being used.
 
 Start with the first and simplest idea that comes to mind, anything. This can be scary. Anchor yourself in your courage to try this. Remember that error is a very important step in creation. Don't expect the final solution to be that simple, but you won't know what's wrong with your simple idea unless you try it out. Use the feedback system as a guide in your creation.
 
