@@ -12,7 +12,9 @@ As the first Backlog entries, we have 2 requirements:
 
 ![Backlog 001](https://drive.google.com/uc?export=view&id=1GAa7uY23liYws2x1712-_zDrrmH413Rs)
 
-It's the basic requirements, still not good user stories. Indeed we must use this simple topics as the basements of our new software. It will be done in the next stages of our project infra-structure.
+It's the basic requirements, we still need to split it into good user stories, specifying each functionality necessary to implement the features. Indeed we need to use this simple topics as the basements of our new software. It is done daily, beginning with the improvement of the project infra-structure and automation, and finalizing applying the tests, before deployment of the current prototype.
+
+Each user story is developed in a specific Git branch. 
 
 Now we need to write some technical issues, related to the beginning and finalizing the sprint.
 
