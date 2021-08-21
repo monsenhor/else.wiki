@@ -18,5 +18,18 @@ Each user story is developed in a specific Git branch.
 
 Now we need to write some technical issues, related to the beginning and finalizing the sprint.
 
+* Prepare the Infrastructure
+* Check and Deploy
+
 So, our Backlog will be like bellow, for now:
 
+![Backlog 001](https://drive.google.com/uc?export=view&id=1GAa7uY23liYws2x1712-_zDrrmH413Rs)
+
+Our new software in this moment does not have any code or artifact. It's time to put hands on.
+
+We will begin our first Sprint, but before we still need to define what we will do exactly.
+
+## Infrastructure
+
+* Prepare an empty __Node.js__ project using __npm__. 
+    We could choose __yarn__, Gulp, Grunt, Bower, Webpack or even Browserify. We have many package and build managers
