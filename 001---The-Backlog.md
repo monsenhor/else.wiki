@@ -8,7 +8,7 @@ In the next lessons we will explain with details what are Epics and Sprints.
 
 On GitHub, the Backlog is made with the Issues list, a Sprint is a Project, and We can think of the Epics as Milestones.
 
-As the first Backlog entries, was made 2 requirements:
+As the first Backlog entries, we have 2 requirements:
 
 ![Backlog 001](https://drive.google.com/uc?export=view&id=1GAa7uY23liYws2x1712-_zDrrmH413Rs)
 
