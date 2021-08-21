@@ -2,7 +2,9 @@
 
 The weird thing about a Backlog is it will not be done.
 
-Well, some issues in the Backlog will be done, actually, but we need to focus on what is more valuable, choose the Issues, create the Sprint and define the Epics, do it first in the timebox, normally 2 weeks, and forget the rest. In the next lessons we will explain with details what are Epics and Sprints.
+Well, some issues in the Backlog will be done, actually, but we need to focus, and do, what is more valuable, so we must choose the simpler and more valuable Issues, create the next Sprint and define the Epics. The first timebox must be enough to finalize a simple, valuable and functional product, normally 2 weeks. And forget the rest. Review daily all requirements and prepare the next Sprint. Publish the first release early. The MVP (Minimum Valuable Product) don't have all requirements and User Stories. It will have around only 10 features, the most simple and important ones.
+
+In the next lessons we will explain with details what are Epics and Sprints.
 
 On GitHub, the Backlog is on the Issues list, a Sprint is a Project, and We can think of the Epics as the Milestones.
 
