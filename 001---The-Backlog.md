@@ -6,7 +6,7 @@ Well, some issues in the Backlog will be done, actually, but we need to focus, a
 
 In the next lessons we will explain with details what are Epics and Sprints.
 
-On GitHub, the Backlog is on the Issues list, a Sprint is a Project, and We can think of the Epics as the Milestones.
+On GitHub, the Backlog is made with the Issues list, a Sprint is a Project, and We can think of the Epics as Milestones.
 
 As the first Backlog entries, was made 2 requirements:
 
